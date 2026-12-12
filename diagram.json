@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "author": "Cole Della-Savia",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "bridge", "top": -113.5, "left": 229.6, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "trolley", "top": 10, "left": 230, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "hoist", "top": 130, "left": 230, "attrs": {} },
+    {
+      "type": "chip-lidar",
+      "id": "lidar1",
+      "top": 60.1,
+      "left": -224.88,
+      "rotate": 270,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "bridge:CLK", "esp:32", "green", [ "h-403.6", "v188.5" ] ],
+    [ "bridge:DT", "esp:33", "blue", [ "h-394", "v188.6" ] ],
+    [ "bridge:SW", "esp:25", "orange", [ "h-384.4", "v188.6" ] ],
+    [ "bridge:VCC", "esp:3V3", "red", [ "h-374.8", "v102.5" ] ],
+    [ "bridge:GND", "esp:GND.1", "black", [ "h-365.2", "v218.1" ] ],
+    [ "trolley:CLK", "esp:26", "green", [ "v-37.1", "h-341.39" ] ],
+    [ "trolley:DT", "esp:27", "blue", [ "h38", "v78.2", "h-379.39" ] ],
+    [ "trolley:SW", "esp:14", "orange", [ "h47.6", "v-65.8", "h-388.99" ] ],
+    [ "trolley:VCC", "esp:3V3", "red", [ "h66.8", "v-55.9", "h-408.19" ] ],
+    [ "trolley:GND", "esp:GND.1", "black", [ "h66.8", "v30.9", "h-408.19" ] ],
+    [ "hoist:CLK", "esp:18", "green", [ "v-22.7", "h-245.24" ] ],
+    [ "hoist:DT", "esp:19", "blue", [ "h18.8", "v-51.4", "h-264.04" ] ],
+    [ "hoist:SW", "esp:21", "orange", [ "h28.4", "v63.8", "h-153.6", "v-144" ] ],
+    [ "hoist:VCC", "esp:3V3", "red", [ "h18.8", "v64.1", "h-374.4", "v-201.6" ] ],
+    [ "hoist:GND", "esp:GND.1", "black", [ "h38", "v64.5", "h-412.8", "v-86.4" ] ],
+    [ "lidar1:TX", "esp:16", "purple", [ "v-21.01", "h345.6", "v134.4", "h-72.04" ] ],
+    [ "lidar1:RX", "esp:17", "violet", [ "v-11.41", "h326.4", "v115.2" ] ],
+    [ "lidar1:VCC", "esp:5V", "red", [ "v76.8", "h177.41" ] ],
+    [ "lidar1:GND", "esp:GND.2", "black", [ "v19.2", "h19.2", "v-124.8", "h244.76" ] ]
+  ],
+  "dependencies": {}
+}

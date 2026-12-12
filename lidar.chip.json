@@ -1,0 +1,6 @@
+{
+  "name": "Lidar",
+  "author": "Cole Della-Savia",
+  "pins": ["VCC", "GND", "RX", "TX"],
+  "controls": []
+}
