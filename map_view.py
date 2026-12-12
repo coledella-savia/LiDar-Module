@@ -9,10 +9,10 @@ import paho.mqtt.client as mqtt
 
 # ---------- Settings ----------
 # MQTT settings
-BROKER = sys.argv[1] if len(sys.argv) > 1 else 'test.mosquitto.org'
+BROKER = sys.argv[1] if len(sys.argv) > 1 else 'broker.hivemq.com'
 PORT = 1883
-TOPIC_SCAN = 'lidarcrane/scan2'
-TOPIC_ONLINE = 'lidarcrane/online2'
+TOPIC_SCAN = 'lidarcrane/scan'
+TOPIC_ONLINE = 'lidarcrane/online'
 
 # -------- Grid settings ---------
 CELL_MM = 50           # grid cell size
