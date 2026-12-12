@@ -1,3 +1,5 @@
+// MQTT
+
 #include <WiFi.h>
 #include <PubSubClient.h>
 #include "main.h"
@@ -6,7 +8,7 @@
 // ---------- MQTT settings ----------
 const char* WIFI_SSID      = "Wokwi-GUEST";
 const char* WIFI_PASSWORD  = "";
-const char* MQTT_HOST      = "test.mosquitto.org";
+const char* MQTT_HOST      = "broker.hivemq.com";
 const uint16_t MQTT_PORT   = 1883;
 const char* TOPIC_SCAN     = "lidarcrane/scan";
 const char* TOPIC_ONLINE   = "lidarcrane/online";
